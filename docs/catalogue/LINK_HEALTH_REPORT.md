@@ -2,7 +2,7 @@
 
 **Project:** Unified Life Services Platform  
 **Purpose:** Automated link health and allowlist integrity verification  
-**Last Run:** 2026-11-09  
+**Last Run:** 2026-11-16  
 **Mode:** Live Network Check  
 **Total URLs Audited:** 22  
 **Failed / Disallowed URLs:** 0  
@@ -18,7 +18,7 @@
 | ⚠️ WARN | `https://abha.abdm.gov.in/abha/v3/register` | 403 | Yes | create-abha-id, create-abha-id | HTTP status 403 |
 | ⚠️ WARN | `https://abdm.gov.in/abha` | 403 | Yes | create-abha-id, create-abha-id | HTTP status 403 |
 | ✅ OK | `https://www.digilocker.gov.in/` | 200 | Yes | digilocker-account-setup, digilocker-account-setup, digilocker-account-setup | Reachable |
-| ✅ OK | `https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do` | 302 | Yes | driving-licence-renewal, driving-licence-renewal | Reachable |
+| ❌ TIMEOUT | `https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do` | - | Yes | driving-licence-renewal, driving-licence-renewal | Connection timed out |
 | ⚠️ WARN | `https://parivahan.gov.in/parivahan//en/content/driving-licence` | 403 | Yes | driving-licence-renewal, driving-licence-renewal | HTTP status 403 |
 | ⚠️ WARN | `https://passbook.epfindia.gov.in/MemberPassBook/Login` | 405 | Yes | epf-passbook-claim-status, epf-passbook-claim-status | HTTP status 405 |
 | ❌ TIMEOUT | `https://epfindia.gov.in/` | - | Yes | epf-passbook-claim-status, epf-passbook-claim-status | Connection timed out |
