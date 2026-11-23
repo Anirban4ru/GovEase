@@ -2,7 +2,7 @@
 
 **Project:** Unified Life Services Platform  
 **Purpose:** Automated link health and allowlist integrity verification  
-**Last Run:** 2026-11-16  
+**Last Run:** 2026-11-23  
 **Mode:** Live Network Check  
 **Total URLs Audited:** 22  
 **Failed / Disallowed URLs:** 0  
@@ -18,7 +18,7 @@
 | ⚠️ WARN | `https://abha.abdm.gov.in/abha/v3/register` | 403 | Yes | create-abha-id, create-abha-id | HTTP status 403 |
 | ⚠️ WARN | `https://abdm.gov.in/abha` | 403 | Yes | create-abha-id, create-abha-id | HTTP status 403 |
 | ✅ OK | `https://www.digilocker.gov.in/` | 200 | Yes | digilocker-account-setup, digilocker-account-setup, digilocker-account-setup | Reachable |
-| ❌ TIMEOUT | `https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do` | - | Yes | driving-licence-renewal, driving-licence-renewal | Connection timed out |
+| ✅ OK | `https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do` | 302 | Yes | driving-licence-renewal, driving-licence-renewal | Reachable |
 | ⚠️ WARN | `https://parivahan.gov.in/parivahan//en/content/driving-licence` | 403 | Yes | driving-licence-renewal, driving-licence-renewal | HTTP status 403 |
 | ⚠️ WARN | `https://passbook.epfindia.gov.in/MemberPassBook/Login` | 405 | Yes | epf-passbook-claim-status, epf-passbook-claim-status | HTTP status 405 |
 | ❌ TIMEOUT | `https://epfindia.gov.in/` | - | Yes | epf-passbook-claim-status, epf-passbook-claim-status | Connection timed out |
@@ -32,7 +32,7 @@
 | ⚠️ WARN | `https://pmayg.nic.in/netiayHome/home.aspx` | - | Yes | pmay-beneficiary-status, pmay-beneficiary-status, pmay-beneficiary-status | getaddrinfo ENOTFOUND pmayg.nic.in |
 | ✅ OK | `https://nfsa.gov.in/portal/know_your_ration_card` | 200 | Yes | ration-card-nfsa-status, ration-card-nfsa-status, ration-card-nfsa-status | Reachable |
 | ✅ OK | `https://www.swavlambancard.gov.in/` | 301 | Yes | swavlamban-udid-card, swavlamban-udid-card, swavlamban-udid-card | Reachable |
-| ⚠️ WARN | `https://voters.eci.gov.in/` | 406 | Yes | voter-id-epic-download, voter-id-epic-download, voter-id-epic-download | HTTP status 406 |
+| ✅ OK | `https://voters.eci.gov.in/` | 200 | Yes | voter-id-epic-download, voter-id-epic-download, voter-id-epic-download | Reachable |
 
 ---
 *Report generated automatically by `scripts/check-links.mjs`*
