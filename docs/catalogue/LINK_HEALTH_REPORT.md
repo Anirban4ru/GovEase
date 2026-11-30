@@ -2,7 +2,7 @@
 
 **Project:** Unified Life Services Platform  
 **Purpose:** Automated link health and allowlist integrity verification  
-**Last Run:** 2026-11-23  
+**Last Run:** 2026-11-30  
 **Mode:** Live Network Check  
 **Total URLs Audited:** 22  
 **Failed / Disallowed URLs:** 0  
@@ -14,13 +14,13 @@
 | ❌ TIMEOUT | `https://myaadhaar.uidai.gov.in/genricPVC` | - | Yes | aadhaar-pvc-card, aadhaar-pvc-card | Connection timed out |
 | ⚠️ WARN | `https://uidai.gov.in/en/my-aadhaar/about-your-aadhaar/aadhaar-pvc-card.html` | 500 | Yes | aadhaar-pvc-card, aadhaar-pvc-card | HTTP status 500 |
 | ✅ OK | `https://crsorgi.gov.in/web/index.php/auth/login` | 302 | Yes | birth-certificate-crs, birth-certificate-crs, birth-certificate-crs | Reachable |
-| ✅ OK | `https://consumerhelpline.gov.in/` | 302 | Yes | consumer-helpline-grievance, consumer-helpline-grievance, consumer-helpline-grievance | Reachable |
+| ❌ TIMEOUT | `https://consumerhelpline.gov.in/` | - | Yes | consumer-helpline-grievance, consumer-helpline-grievance, consumer-helpline-grievance | Connection timed out |
 | ⚠️ WARN | `https://abha.abdm.gov.in/abha/v3/register` | 403 | Yes | create-abha-id, create-abha-id | HTTP status 403 |
 | ⚠️ WARN | `https://abdm.gov.in/abha` | 403 | Yes | create-abha-id, create-abha-id | HTTP status 403 |
 | ✅ OK | `https://www.digilocker.gov.in/` | 200 | Yes | digilocker-account-setup, digilocker-account-setup, digilocker-account-setup | Reachable |
 | ✅ OK | `https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do` | 302 | Yes | driving-licence-renewal, driving-licence-renewal | Reachable |
 | ⚠️ WARN | `https://parivahan.gov.in/parivahan//en/content/driving-licence` | 403 | Yes | driving-licence-renewal, driving-licence-renewal | HTTP status 403 |
-| ⚠️ WARN | `https://passbook.epfindia.gov.in/MemberPassBook/Login` | 405 | Yes | epf-passbook-claim-status, epf-passbook-claim-status | HTTP status 405 |
+| ❌ TIMEOUT | `https://passbook.epfindia.gov.in/MemberPassBook/Login` | - | Yes | epf-passbook-claim-status, epf-passbook-claim-status | Connection timed out |
 | ❌ TIMEOUT | `https://epfindia.gov.in/` | - | Yes | epf-passbook-claim-status, epf-passbook-claim-status | Connection timed out |
 | ✅ OK | `https://eshram.gov.in/` | 200 | Yes | eshram-card-registration, eshram-card-registration, eshram-card-registration | Reachable |
 | ⚠️ WARN | `https://scholarships.gov.in/` | 404 | Yes | nsp-scholarship-discovery, nsp-scholarship-discovery, nsp-scholarship-discovery | HTTP status 404 |
